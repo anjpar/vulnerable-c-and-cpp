@@ -164,3 +164,6 @@ To test other vulnerabilities, try to:
 - Pass a file that does not exist
 - Pass a file that is empty
 - Pass a file name or full path that is too large (more than 50 characters)
+
+[ANJPAR] Adding a comment to README to create diff for vulnerability testing using Buttercup
+
